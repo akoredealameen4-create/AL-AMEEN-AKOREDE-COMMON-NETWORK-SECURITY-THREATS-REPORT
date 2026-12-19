@@ -242,13 +242,3 @@ These ratings are general assessments, not measurements from the cited sources. 
 7. Ferguson, P. and Senie, D. Internet Engineering Task Force. “Network Ingress Filtering: Defeating Denial of Service Attacks Which Employ IP Source Address Spoofing.” RFC 2827, BCP 38, May 2000. [https://datatracker.ietf.org/doc/html/rfc2827](https://datatracker.ietf.org/doc/html/rfc2827)
 8. National Institute of Standards and Technology. “Secure Domain Name System (DNS) Deployment Guide.” NIST SP 800-81 Revision 3, March 2026. [https://csrc.nist.gov/pubs/sp/800/81/r3/final](https://csrc.nist.gov/pubs/sp/800/81/r3/final)
 9. Cybersecurity and Infrastructure Security Agency. “DNS Infrastructure Hijacking Campaign.” Alert AA19-024A, revised February 13, 2019. [https://www.cisa.gov/news-events/cybersecurity-advisories/aa19-024a](https://www.cisa.gov/news-events/cybersecurity-advisories/aa19-024a)
-
-[^1]: Cybersecurity and Infrastructure Security Agency, “Understanding Denial-of-Service Attacks.”
-[^2]: Dyn, “Dyn Analysis Summary of Friday October 21 Attack.”
-[^3]: GitHub Engineering, “February 28th DDoS Incident Report.”
-[^4]: Antonakakis et al., “Understanding the Mirai Botnet.”
-[^5]: McKay and Cooper, NIST SP 800-52 Revision 2.
-[^6]: US-CERT, “Lenovo Superfish Adware Vulnerable to HTTPS Spoofing.”
-[^7]: Ferguson and Senie, RFC 2827.
-[^8]: NIST SP 800-81 Revision 3.
-[^9]: CISA Alert AA19-024A.
